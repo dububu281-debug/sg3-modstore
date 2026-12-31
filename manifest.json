@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "三国时代3 V3.10 模组商店",
-  "generatedAt": "2026-12-31T02:42:02.624Z",
+  "generatedAt": "2026-12-31T04:22:58.979Z",
   "packages": [
     {
       "id": "sg3.v310-equipment",
@@ -45,15 +45,15 @@
     {
       "id": "sg3.v310-citybuild",
       "name": "V3.10 城池建设",
-      "version": "1.0.0",
-      "summary": "每类城池 10 级建设、升格与分级货架；规则参数随包更新。",
-      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；每级刷新建造成本。规则档包含升级基数、升格费用、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
+      "version": "1.1.0",
+      "summary": "每类城池 10 级建设、升格选地形、分级货架；规则参数随包更新。",
+      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；升格后城建从 Lv.1 重新建设，并从两张合适地形中选新地图。规则档包含升级基数、升格费用、重置等级、地形选项数、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1354,
-      "sha256": "fbf4ec5eb71526d1260e0d2ec3e620507d1de72f2e0ea749db830609bf209ecc",
-      "url": "packages/sg3.v310-citybuild-1.0.0.zip",
-      "signature": "4Y3gEEBO3q84ul8XScGgnovrGrcGsWOKmsEpHZtPBNidOOW99f8cNrIfc0lzQ9i5dzxKlSM1qCBBIxgIdqrcAA=="
+      "size": 1498,
+      "sha256": "5687707c6a4cde2bab086d1e89b59c9d7b0e5d1f8e20cc8e5f8a2557e44d6e69",
+      "url": "packages/sg3.v310-citybuild-1.1.0.zip",
+      "signature": "F5Cxm1miiEPJVzPBb7MfO/nLl5byX2ofoXBVH4cz4k014hKP2IpCNAVUaAwmTODzCcjUWke8dIcbpC/98FI0Cg=="
     },
     {
       "id": "sg3.v310-store-ui",
