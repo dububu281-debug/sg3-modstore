@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "三国时代3 V3.10 模组商店",
-  "generatedAt": "2026-12-31T04:22:58.979Z",
+  "generatedAt": "2026-12-31T06:41:55.990Z",
   "packages": [
     {
       "id": "sg3.v310-equipment",
@@ -19,15 +19,15 @@
     {
       "id": "sg3.v310-economy",
       "name": "V3.10 人口经济优化",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "summary": "按人口、城建等级与城池规模计算人口增长与每回合钱粮。",
-      "description": "运行时经济策略包：人口增长和钱粮收入改为人口×城建系数×城池系数；关隘只增长人口不产生额外钱粮。需搭配城池建设模组发挥城建等级效果。",
+      "description": "运行时经济策略包：人口增长和钱粮收入改为人口×城建系数×城池系数；关隘只增长人口不产生额外钱粮。升格后从 Lv.0 重新建设，旧档未设置城建等级仍按 Lv.1 兼容。需搭配城池建设模组发挥城建等级效果。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 2169,
-      "sha256": "5fb777ce2bb688a41fab5469c230095a64d34ede2f2e3e7fbe124d4720e2c516",
-      "url": "packages/sg3.v310-economy-2.0.0.zip",
-      "signature": "SlJwNSmqF3XpzfPP9JKxam79lrAOyIdGE35AfQh9WDhEHApUMiq31iVs2MsMUKziI9CE1iOJzKM3ekAmvrN8Dg=="
+      "size": 2440,
+      "sha256": "73faf46295ba96857dc321d777ca661489683fe50c576ca05e2ddd89edbb7b2a",
+      "url": "packages/sg3.v310-economy-2.1.0.zip",
+      "signature": "t7rFRjuYHVDomWjau+LIobYk0aXK5i5TfyaZQUc3zSApiapp7+ILhCW6qOzC7ro1s7q4Xk+svcdEFpKwjp6/DQ=="
     },
     {
       "id": "sg3.v310-grain",
@@ -45,15 +45,15 @@
     {
       "id": "sg3.v310-citybuild",
       "name": "V3.10 城池建设",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "summary": "每类城池 10 级建设、升格选地形、分级货架；规则参数随包更新。",
-      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；升格后城建从 Lv.1 重新建设，并从两张合适地形中选新地图。规则档包含升级基数、升格费用、重置等级、地形选项数、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
+      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；每次升格后城建从 Lv.0 重新建设，并从两张合适地形中重选新地图。规则档包含升级基数、升格费用、重置等级、地形选项数、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1498,
-      "sha256": "5687707c6a4cde2bab086d1e89b59c9d7b0e5d1f8e20cc8e5f8a2557e44d6e69",
-      "url": "packages/sg3.v310-citybuild-1.1.0.zip",
-      "signature": "F5Cxm1miiEPJVzPBb7MfO/nLl5byX2ofoXBVH4cz4k014hKP2IpCNAVUaAwmTODzCcjUWke8dIcbpC/98FI0Cg=="
+      "size": 1507,
+      "sha256": "599ab5fd3477fb3a8dd4856c60298a4404f348eefcb1a56fe4f1aa50ac903b4d",
+      "url": "packages/sg3.v310-citybuild-1.2.0.zip",
+      "signature": "YKJGrkT9JPHmXLcCbnyCkBAkwOpdMuR87/EuShnEFgsvcdciLnPbwOuIRnLMnG563ZT0hWFq7G/tIb2AcDndDg=="
     },
     {
       "id": "sg3.v310-store-ui",
