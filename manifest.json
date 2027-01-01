@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "title": "三国时代3 V3.10 模组商店",
-  "generatedAt": "2027-01-01T03:55:21.123Z",
+  "generatedAt": "2027-01-01T06:00:00.575Z",
   "packages": [
     {
       "id": "sg3.v310-equipment",
       "name": "V3.10 装备扩充",
-      "version": "1.2.0",
-      "summary": "76 条装备线、228 件装备（含原版 15 件）；目录与可热更新效果参数表。",
-      "description": "把已定稿的装备方案接入游戏：新增兵器、防具、战马、火器、机动与守城装备；同时下发 48 项效果参数（暴击、减伤、水战、守城、金汁、调兵等），稳定核心按表结算并保留默认回退。",
+      "version": "1.3.0",
+      "summary": "76 条装备线、228 件装备（含原版 15 件）；目录与可热更新效果参数表；配套 m21 稳定壳提供 AI 装备规划器。",
+      "description": "把已定稿的装备方案接入游戏：新增兵器、防具、战马、火器、机动与守城装备；同时下发 48 项效果参数（暴击、减伤、水战、守城、金汁、调兵等），稳定核心按表结算并保留默认回退。1.3.0 对齐 m21 客户端：AI 装备规划器（24 流派 × 5 套搭配、按城市发展与经济动态选档、按优先级卖旧换新）在 m21 稳定壳的武器拓展模组宿主中实现；m20 及更旧壳仍只使用本包的目录与效果参数，不会获得 AI 规划器。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 208443,
-      "sha256": "81616dbf23c4f06f18b3069c8e44ac5657ed011ee9915e584acf23950fe78153",
-      "url": "packages/sg3.v310-equipment-1.2.0.zip",
-      "signature": "rxYnZ0TsRlEKa5aL3ymofTtAgKji7Xhq55qrI+tKwFXCF5Ao8/BVx+khnmE06EatBa7W1EV/lJ3X0JYclaiVCA=="
+      "size": 208731,
+      "sha256": "9e7cf39a9cd2d2294d1b1caba8d2ff647643d908b5b53be7b20e5031540c1131",
+      "url": "packages/sg3.v310-equipment-1.3.0.zip",
+      "signature": "ENcX0CFaxMTRIXLjF0DPR6FZA7itIJRZ2wlnWIomdRy2hF31LNIAUD3uZdbErEqw0R9wgCnFpgA3HDutYUA1BA=="
     },
     {
       "id": "sg3.v310-economy",
