@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "三国时代3 V3.10 模组商店",
-  "generatedAt": "2026-12-31T11:48:45.534Z",
+  "generatedAt": "2027-01-01T01:17:13.034Z",
   "packages": [
     {
       "id": "sg3.v310-equipment",
@@ -125,26 +125,26 @@
       "name": "AI 增强",
       "version": "1.1.0",
       "summary": "运行时 AI 规则包：练兵、太守、赈灾、官爵、婚育、巡查与装备采购参数由签名策略下发。",
-      "description": "启用后 AI 势力按策略每年练兵、任命太守、自动赈灾、授爵晋升、婚育巡查并采购装备；全部阈值与费率由签名包控制，稳定壳保留默认回退与本机模组开关。",
+      "description": "启用后 AI 势力按策略每年练兵、任命太守、自动赈灾、授爵晋升、婚育巡查并采购装备；全部阈值与费率由签名包控制，关闭或卸载时稳定壳回退原版 AI。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1833,
-      "sha256": "8724f2cd06d6ee6c81d449b65fe3b028cb197981385ff7471edbc624c151dcc8",
+      "size": 1827,
+      "sha256": "8238f4d8a84099dacfabe0400e68855b4ec03de372eee9b84036b0c1bcda9cc4",
       "url": "packages/sg3.ai-mod-1.1.0.zip",
-      "signature": "Fu4Og9a2xZ2etTfjbYrsKNUPdQ8+OPRrQTIo54O7+JOpClpXs7v8rop1Q0TFhWq3M45PmbJyk9k2Ib5ZlSPwAg=="
+      "signature": "jAzu38Jfu7+4a5rq/HDsVV4DWrNlzQOC3i9wUlUJ0sAkPZoZdsTX7C7JV4sdDB3bXBmtdXBG4E59fmt564G1BA=="
     },
     {
       "id": "sg3.rank-mod",
       "name": "官爵与等级扩充",
       "version": "1.2.0",
       "summary": "运行时官爵规则包：晋升城数门槛、带兵倍率与起始城数由签名策略下发。",
-      "description": "启用后按策略计算五级官爵的晋升门槛与官爵带兵倍率；全部参数由签名包控制，稳定壳保留默认回退与本机模组开关。",
+      "description": "启用后按策略计算五级官爵的晋升门槛与官爵带兵倍率；全部参数由签名包控制，关闭或卸载时稳定壳回退原版官爵规则。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1143,
-      "sha256": "8f5fe6e607d041fe62c910ab64be106f6bfa025562554000c7bce023e06dca45",
+      "size": 1146,
+      "sha256": "2807f6ff6a9227329463638dc8273e9e8218ff1df28bb9283fd22af8071410c9",
       "url": "packages/sg3.rank-mod-1.2.0.zip",
-      "signature": "0MBXkHlK3TQXUZdjsR4cIVwcCLYPQWYZReX0O9crSCn2IggSnrPsCs/O4UrDv9CiwkhpEHnTjp2eKDsASrpPCw=="
+      "signature": "a4xOwLtU3x/g1i8g0AdLqkjn9Sol0j+0RKxuQVOvn0FCUUqz6d0QlyJPlcjZdhqs7Mmmrc9p1vE9Sn35RwjEAA=="
     },
     {
       "id": "sg3.artifact-mod",
@@ -318,41 +318,15 @@
     {
       "id": "sg3.modmgr-mod",
       "name": "统一模组管理",
-      "version": "1.1.0",
-      "summary": "运行时模组管理规则包：统一列表的标题、说明、排序、显示字段与可用操作由签名策略下发。",
-      "description": "启用后内置模组与商店扩展包显示在同一列表中，不区分本地与商店页签；排序、编号/状态显示、来源区、商店操作与内置开关由策略控制。",
+      "version": "1.2.0",
+      "summary": "运行时模组管理规则包：商店列表的标题、说明、排序、显示字段与可用操作由签名策略下发。",
+      "description": "启用后模组管理只显示商店目录与已安装模组，不区分本地与商店页签；排序、编号/状态显示、来源区与安装、更新、启停、卸载操作由策略控制。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1593,
-      "sha256": "328f70e6bee95030626054bbeb345a18a87580607fd94f5829dd86cb3e02451d",
-      "url": "packages/sg3.modmgr-mod-1.1.0.zip",
-      "signature": "cWXDjnTnHHN5NIPSBjBxbsVR3QN3VGnzO6OZIDI9QBpT8B3Dpw5ktukaoKHSZY14SOZ3nDZZXCwsln/1PSjVAA=="
-    },
-    {
-      "id": "sg3.zombie-mod",
-      "name": "僵尸模式",
-      "version": "1.1.0",
-      "summary": "运行时僵尸规则包：僵尸等级/繁育/巢穴/生物质/攻城攻防与界面布局参数由签名策略下发。",
-      "description": "启用后可按策略修改僵尸上限、等级成长、繁育经验、巢穴容量、生物质收入与出征消耗、城墙攻防以及僵尸面板布局；关闭后回到普通玩法。",
-      "apiVersion": 1,
-      "minRuntime": "1.0.0",
-      "size": 1689,
-      "sha256": "3679b76cb42c7f5ec58ebe572fc7e3d65a3f38ee6767021e00d498de0c22b455",
-      "url": "packages/sg3.zombie-mod-1.1.0.zip",
-      "signature": "/4I0Q+7k2RHmpi6EIfrrE31c3Iz8o4h1B5AcxfUGtCtNsXVfLJv6mgU1WQyW56pZRAGGc5gLZ74XV8PUb1LIBg=="
-    },
-    {
-      "id": "sg3.avatar-mod",
-      "name": "人物外貌（头像部件）扩展",
-      "version": "1.1.0",
-      "summary": "运行时外貌规则包：头像部件注册表、随机与子嗣继承概率由签名策略下发。",
-      "description": "启用后头像部件列表、随机武将与子嗣继承走策略注册表；关闭时完全回退 V3.10 原版外貌部件与随机逻辑。",
-      "apiVersion": 1,
-      "minRuntime": "1.0.0",
-      "size": 3878,
-      "sha256": "04259f2db25dfb20909299726c581759ed8b4d122b541a56dde216f5426e26d9",
-      "url": "packages/sg3.avatar-mod-1.1.0.zip",
-      "signature": "Hj2/mc3XQm1QVKyL0issbsHPE9cg2y3HdgC6YErIgQYKJfMFAPCCKqkzEcCgu9qzZ90aFG9ANFcrmV8mo+28Ag=="
+      "size": 1406,
+      "sha256": "c00af67e77ad4bc94913d7487e932127239dde4b6567144ee0c2c531a46f5e7c",
+      "url": "packages/sg3.modmgr-mod-1.2.0.zip",
+      "signature": "4gnfqUFqQtgmibYMKU634Xc9Ue3q8wF5KOyt2RwHFI0IklFUCUK4P+SMrIdgVQibuw0rvgo1cB3pYp6/8r1DBA=="
     },
     {
       "id": "sg3.portrait-mod",
