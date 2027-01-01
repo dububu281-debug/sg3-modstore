@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "三国时代3 V3.10 模组商店",
-  "generatedAt": "2027-01-01T06:00:00.575Z",
+  "generatedAt": "2027-01-01T08:12:41.510Z",
   "packages": [
     {
       "id": "sg3.v310-equipment",
@@ -19,15 +19,15 @@
     {
       "id": "sg3.v310-economy",
       "name": "V3.10 人口经济优化",
-      "version": "2.1.0",
-      "summary": "按人口、城建等级与城池规模计算人口增长与每回合钱粮。",
-      "description": "运行时经济策略包：人口增长和钱粮收入改为人口×城建系数×城池系数；关隘只增长人口不产生额外钱粮。升格后从 Lv.0 重新建设，旧档未设置城建等级仍按 Lv.1 兼容。需搭配城池建设模组发挥城建等级效果。",
+      "version": "2.2.0",
+      "summary": "人口按容量饱和增长，钱粮改为基础值+人口项，抑制后期经济膨胀。",
+      "description": "运行时经济策略包：人口按（1200+0.06×人口）×剩余容量×城建系数×城型系数增长，未达上限至少+200；钱粮以结算后人口计算，金=(750+0.00083×人口)×系数/回合、粮=(300+0.00036×人口)×系数（仅秋收），关隘不产生钱粮。城建 Lv.0 为基准、每级+4%，大城+4%、都城+8%。升格后从 Lv.0 重新建设，旧档未设置城建等级仍按 Lv.1 兼容。需搭配城池建设模组发挥城建等级效果。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 2440,
-      "sha256": "73faf46295ba96857dc321d777ca661489683fe50c576ca05e2ddd89edbb7b2a",
-      "url": "packages/sg3.v310-economy-2.1.0.zip",
-      "signature": "t7rFRjuYHVDomWjau+LIobYk0aXK5i5TfyaZQUc3zSApiapp7+ILhCW6qOzC7ro1s7q4Xk+svcdEFpKwjp6/DQ=="
+      "size": 4081,
+      "sha256": "5b15e995fe56db64ec596f5dfa0781dfe810b78a9fbd298b3fe461bbc4fbb87f",
+      "url": "packages/sg3.v310-economy-2.2.0.zip",
+      "signature": "aO5+OY0+idVVTAAyxaQhRZBLK8TvHrbkFen69Q0EwXxwE2vYWsPFOY9lKDqokO2nymx6tFE94XbbTo/zM3gbBw=="
     },
     {
       "id": "sg3.v310-grain",
@@ -45,15 +45,15 @@
     {
       "id": "sg3.v310-citybuild",
       "name": "V3.10 城池建设",
-      "version": "1.2.0",
-      "summary": "每类城池 10 级建设、升格选地形、分级货架；规则参数随包更新。",
-      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；每次升格后城建从 Lv.0 重新建设，并从两张合适地形中重选新地图。规则档包含升级基数、升格费用、重置等级、地形选项数、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
+      "version": "1.3.0",
+      "summary": "城池建设与升格；都城按非关隘城数的百分比限额（默认 25%，至少 1 座）。",
+      "description": "运行时城池建设策略包：小城→大城→都城，关隘不可升格；每次升格后城建从 Lv.0 重新建设，并从两张合适地形中重选新地图。新增都城配额（capitalQuotaPct=25、minCapitals=1），按势力非关隘城数动态计算并同时约束玩家与 AI 升格，旧档已超额不降级；AI 升级/升格保留储备金（aiBuildReserve=500、aiPromoteReserve=2000）。规则档包含升级基数、升格费用、重置等级、地形选项数、商城分档与人口系数，稳定壳提供建造、商店分页和存档引擎。",
       "apiVersion": 1,
       "minRuntime": "1.0.0",
-      "size": 1507,
-      "sha256": "599ab5fd3477fb3a8dd4856c60298a4404f348eefcb1a56fe4f1aa50ac903b4d",
-      "url": "packages/sg3.v310-citybuild-1.2.0.zip",
-      "signature": "YKJGrkT9JPHmXLcCbnyCkBAkwOpdMuR87/EuShnEFgsvcdciLnPbwOuIRnLMnG563ZT0hWFq7G/tIb2AcDndDg=="
+      "size": 1856,
+      "sha256": "e61d094e97ef804a3604c7cdb0862c574c6a228b7451e327fe0239d841a7a7aa",
+      "url": "packages/sg3.v310-citybuild-1.3.0.zip",
+      "signature": "wVJa1BxbtdbqDYBDTtTCH72lyyCfeqhsrkLct/eie6fA+jdt+y5NGGmD/LJbi9K+sh6TfUG7bOVmJJ4Oo/mrBw=="
     },
     {
       "id": "sg3.v310-store-ui",
